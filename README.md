@@ -1,15 +1,20 @@
-# 트리키 요트: 악마의 주사위 — 소개 사이트
+# 트리키 요트: 악마의 주사위 — 공식 사이트
 
-Studio 10&6의 주사위 로그라이크 **트리키 요트(Tricky Yacht)** 랜딩페이지입니다.
+Studio 10&6의 주사위 로그라이크 **트리키 요트(Tricky Yacht)** 소개 사이트입니다.
 
 - 사이트: https://jungys24.github.io/playtrickyyacht/
 - 무료 데모: https://store.onstove.com/ko/games/104888
 
-## 구성
-- `index.html` — 페이지 전체(HTML + CSS 한 파일)
-- `assets/` — 커버, 아이콘, 로고, 인게임 스크린샷, 바이옴·캐릭터 이미지
-- `fonts/` — Galmuri 픽셀 폰트(SIL OFL 1.1, https://github.com/quiple/galmuri)
-- `robots.txt`, `sitemap.xml` — 검색엔진 수집용
+## 페이지
+- `index.html` — 홈(첫 화면 → 소개 → 특징 → 한 판의 흐름 → 로드맵 → FAQ → 데모 버튼)
+- `characters.html` — 플레이어블 캐릭터 5명
+- `presskit.html` — 프레스 킷(게임 정보, 로고·아이콘·키아트·스크린샷 다운로드, 전체 ZIP)
+- `style.css` — 공통 스타일 (펠트 그린 #1F3B24 · 촛불 골드 #F2C25B · 크림 #FCE9CF)
 
-## GitHub Pages 켜기
-Settings → Pages → Source: **Deploy from a branch** → Branch: `main` / `/ (root)` → Save
+## 에셋
+- `assets/` — 이미지, `assets/presskit/TrickyYacht_PressKit.zip` — 프레스 킷 전체
+- `fonts/` — Galmuri 픽셀 폰트 (SIL OFL 1.1, https://github.com/quiple/galmuri)
+- 배너 배경은 AI로 만든 콘셉트 이미지입니다(로고·캐릭터는 팀 원본 아트).
+
+## GitHub Pages
+Settings → Pages → Source: Deploy from a branch → `main` / `(root)` → Save
