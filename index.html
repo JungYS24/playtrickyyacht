@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>트리키 요트: 악마의 주사위 — 주사위 로그라이크 | Studio 10&amp;6</title>
+<meta name="description" content="트리키 요트는 악마의 주사위로 야추 족보를 맞춰 살아남는 다크 판타지 주사위 로그라이크입니다. 지금 STOVE에서 무료 데모를 플레이해 보세요.">
+<meta name="keywords" content="트리키 요트, Tricky Yacht, 악마의 주사위, 야추, 주사위 로그라이크, 덱빌딩, 인디게임, STOVE, Studio 10&amp;6">
+<link rel="canonical" href="https://jungys24.github.io/playtrickyyacht/">
+<!-- 네이버 서치어드바이저 소유확인 태그를 받으면 아래 줄의 주석을 풀고 content 값을 바꾸세요 -->
+<!-- <meta name="naver-site-verification" content="여기에_네이버_코드"> -->
+<!-- 구글 서치콘솔 소유확인 태그도 같은 방식으로 -->
+<!-- <meta name="google-site-verification" content="여기에_구글_코드"> -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="트리키 요트">
+<meta property="og:title" content="트리키 요트: 악마의 주사위">
+<meta property="og:description" content="굴려라, 지켜라, 박제하라. 야추 족보로 싸우는 다크 판타지 주사위 로그라이크.">
+<meta property="og:image" content="https://jungys24.github.io/playtrickyyacht/assets/cover.jpg">
+<meta property="og:url" content="https://jungys24.github.io/playtrickyyacht/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#08160C">
+<style>
+@font-face{font-family:"Galmuri11";src:url("fonts/Galmuri11-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Galmuri11";src:url("fonts/Galmuri11.woff2") format("woff2");font-weight:400;font-display:swap}
+:root{
+  --felt:#1F3B24;--felt-2:#284a2e;--wood:#633721;--night:#08160C;--cream:#FCE9CF;--gold:#F2C25B;
+  --text:#e9dcc4;--muted:#a9a08c;--line:rgba(252,233,207,.12);
+  --pixel:"Galmuri11",system-ui,sans-serif;
+  --body:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--text);font-family:var(--body);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.pixel{image-rendering:pixelated}
+a{color:var(--gold)}
+.wrap{width:min(1080px,92vw);margin:0 auto}
+h1,h2,h3{font-family:var(--pixel);color:var(--cream);line-height:1.35;margin:0}
+h2{font-size:clamp(1.35rem,2.6vw,1.75rem);margin-bottom:28px}
+h2 .ico{margin-right:.35em}
+section{padding:84px 0;border-top:1px solid var(--line)}
+section.felt{background:radial-gradient(ellipse at center,var(--felt-2) 0%,var(--felt) 45%,var(--night) 100%)}
+.muted{color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted);margin-top:18px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;background:rgba(8,22,12,.88);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--pixel);color:var(--cream);text-decoration:none;font-size:1rem}
+.brand img{width:30px;height:30px}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.92rem}
+.nav ul a{color:var(--text);text-decoration:none}
+.nav ul a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--pixel);font-weight:700;background:var(--gold);color:#2a1a08;text-decoration:none;padding:12px 22px;border-radius:4px;box-shadow:0 4px 0 #a9802d;transition:transform .08s,box-shadow .08s}
+.btn:hover{transform:translateY(2px);box-shadow:0 2px 0 #a9802d}
+.btn.sm{padding:8px 14px;font-size:.85rem;box-shadow:0 3px 0 #a9802d}
+@media (max-width:720px){.nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:min(78vh,720px);display:grid;place-items:center;text-align:center;overflow:hidden;border-top:0;padding:0}
+.hero .bg{position:absolute;inset:0;background:url("assets/cover_no_logo.jpg") center/cover no-repeat;image-rendering:pixelated}
+.hero .bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(8,22,12,.15) 0%,rgba(8,22,12,.55) 60%,rgba(8,22,12,.95) 100%)}
+.hero .inner{position:relative;padding:60px 0}
+.hero .logo{width:min(440px,78vw);margin:0 auto 26px;filter:drop-shadow(0 0 28px rgba(242,194,91,.55))}
+.hero .def{font-size:clamp(.98rem,1.8vw,1.12rem);max-width:640px;margin:0 auto 10px}
+.slogan{font-family:var(--pixel);font-weight:700;color:var(--gold);font-size:clamp(1.4rem,3.4vw,2.1rem);margin:18px 0 30px;letter-spacing:.02em}
+.hero .sub{display:block;margin-top:14px;font-size:.85rem;color:var(--muted)}
+
+/* intro */
+.intro{display:grid;grid-template-columns:2fr 3fr;gap:48px;align-items:center}
+.intro p{margin:0 0 14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tag{font-family:var(--pixel);font-size:.85rem;background:rgba(242,194,91,.12);color:var(--gold);border:1px solid rgba(242,194,91,.35);padding:4px 10px;border-radius:3px}
+.tag.plain{background:transparent;color:var(--muted);border-color:var(--line)}
+@media (max-width:820px){.intro{grid-template-columns:1fr}.intro img{max-width:340px;margin:0 auto}}
+
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media (max-width:820px){.grid3{grid-template-columns:1fr}}
+.card{background:rgba(8,22,12,.55);border:1px solid var(--line);border-radius:6px;padding:26px}
+.card h3{font-size:1.08rem;margin:10px 0 10px}
+.card p{margin:0;color:var(--muted)}
+.card b{color:var(--cream)}
+.card .emoji{font-size:1.6rem}
+
+/* flow */
+.step .num{font-family:var(--pixel);color:var(--gold);font-size:.85rem}
+.step .when{display:inline-block;margin-top:14px;font-size:.8rem;color:var(--gold)}
+.flow-arrow{display:none}
+.shot{margin-top:34px;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.shot figcaption{font-size:.85rem;color:var(--muted);padding:10px 14px;background:rgba(8,22,12,.7)}
+video{width:100%;display:block;background:#000}
+details{border:1px solid var(--line);border-radius:6px;background:rgba(8,22,12,.45);margin-top:14px}
+details>summary{cursor:pointer;list-style:none;padding:16px 20px;font-family:var(--pixel);color:var(--cream)}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"▸";color:var(--gold);margin-right:10px;display:inline-block;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+details .body{padding:0 20px 18px;color:var(--muted)}
+.biomes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.biomes figure{margin:0}
+.biomes img{border-radius:4px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.biomes figcaption{font-size:.82rem;margin-top:6px}
+@media (max-width:620px){.biomes{grid-template-columns:repeat(2,1fr)}}
+
+/* roadmap */
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.95rem;min-width:620px}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--pixel);color:var(--cream);font-weight:700;font-size:.88rem}
+td:first-child{font-family:var(--pixel);color:var(--cream);white-space:nowrap}
+.now{color:var(--gold);font-weight:700}
+blockquote{margin:34px 0 0;padding:22px 26px;border-left:4px solid var(--gold);background:rgba(8,22,12,.55);border-radius:0 6px 6px 0;color:var(--cream)}
+blockquote cite{display:block;margin-top:8px;font-style:normal;color:var(--muted);font-size:.88rem}
+
+/* faq */
+.faq details>summary{font-size:1rem}
+
+/* cta */
+.cta{text-align:center}
+.cta-box{background:linear-gradient(180deg,rgba(242,194,91,.14),rgba(242,194,91,.05));border:1px solid rgba(242,194,91,.45);border-radius:8px;padding:46px 24px}
+.cta-box p{margin:16px 0 0;color:var(--muted)}
+.more{margin-top:26px;text-align:left}
+.chars{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:6px}
+.chars figure{margin:0;text-align:center}
+.chars img{height:120px;width:auto;margin:0 auto;object-fit:contain}
+.chars figcaption{font-size:.8rem;margin-top:8px}
+.chars b{display:block;font-family:var(--pixel);color:var(--cream);font-size:.8rem}
+@media (max-width:720px){.chars{grid-template-columns:repeat(2,1fr)}}
+
+footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="주요 메뉴">
+  <div class="wrap">
+    <a class="brand" href="#top"><img class="pixel" src="assets/favicon.png" alt="">트리키 요트</a>
+    <ul>
+      <li><a href="#about">게임 소개</a></li>
+      <li><a href="#flow">한 판의 흐름</a></li>
+      <li><a href="#roadmap">로드맵</a></li>
+      <li><a href="#faq">자주 묻는 질문</a></li>
+    </ul>
+    <a class="btn sm" href="https://store.onstove.com/ko/games/104888" target="_blank" rel="noopener">▶ 데모 플레이</a>
+  </div>
+</nav>
+
+<!-- 1 첫 화면: 이게 뭐지 -->
+<header class="hero" id="top">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="inner wrap">
+    <h1><img class="logo pixel" src="assets/logo.png" alt="트리키 요트 (Tricky Yacht)"></h1>
+    <p class="def"><b>트리키 요트</b> — 악마의 주사위로 족보를 맞춰 살아남는 다크 판타지 주사위 로그라이크</p>
+    <p class="slogan">굴려라, 지켜라, 박제하라.</p>
+    <a class="btn" href="https://store.onstove.com/ko/games/104888" target="_blank" rel="noopener">▶ STOVE에서 무료 데모 받기</a>
+    <span class="sub">PC · 무료 데모 · 마우스만으로 플레이</span>
+  </div>
+</header>
+
+<main>
+<!-- 2 한눈에 소개: 어떤 게임이지 -->
+<section id="about">
+  <div class="wrap intro">
+    <img class="pixel" src="assets/capsule_vertical.jpg" alt="트리키 요트 키아트 — 기사, 소악마, 드래곤, 미믹" loading="lazy">
+    <div>
+      <h2>야추 족보로 싸우는 주사위 로그라이크</h2>
+      <p>주사위 5개를 굴려 야추 족보를 완성하면, 그 점수가 곧 몬스터에게 주는 피해량이 됩니다.</p>
+      <p>체력은 스테이지가 끝나도 회복되지 않아서, 무엇을 킵하고 언제 리롤할지가 생존을 좌우합니다.</p>
+      <p>쓰러뜨린 적을 박제해 얻은 피규어로 시너지를 만들고, 나만의 12개 주사위 덱을 완성하세요.</p>
+      <div class="tags">
+        <span class="tag">#굴림</span><span class="tag">#킵</span><span class="tag">#박제</span>
+        <span class="tag plain">다크 판타지</span><span class="tag plain">로그라이크</span><span class="tag plain">덱빌딩</span><span class="tag plain">PC</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 특징: 왜 재미있지 -->
+<section class="felt" id="features">
+  <div class="wrap">
+    <h2><span class="ico">🎯</span>이 게임의 특징</h2>
+    <div class="grid3">
+      <article class="card"><div class="emoji">🎲</div><h3>족보가 곧 공격이다</h3><p>원페어부터 야추까지, 맞춘 족보의 점수가 그대로 피해량이 됩니다. 마지막 리롤에서 야추가 터질 때의 <b>짜릿함</b>이 핵심입니다.</p></article>
+      <article class="card"><div class="emoji">🗿</div><h3>피규어가 판을 바꾼다</h3><p>상점·몬스터 박제·지역 클리어 보상으로 피규어를 모읍니다. 효과가 맞물려 점수가 폭발하는 순간, <b>한 판 더</b> 하고 싶어집니다.</p></article>
+      <article class="card"><div class="emoji">🗺️</div><h3>여정도 주사위로 정한다</h3><p>여정 주사위를 굴려 지도를 나아갑니다. 적·보스·조우자·상인·휴식 중 어디로 갈지, <b>아슬아슬한</b> 선택이 이어집니다.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 4 한 판의 흐름: 실제로 어떻게 흘러가지 -->
+<section id="flow">
+  <div class="wrap">
+    <h2><span class="ico">🔁</span>한 판의 흐름</h2>
+    <div class="grid3">
+      <article class="card step"><span class="num">1</span><h3>굴린다</h3><p>첫 전투, 주사위 다섯 개로 첫 족보를 노립니다.</p><span class="when">첫 번째 바이옴</span></article>
+      <article class="card step"><span class="num">2</span><h3>지킨다</h3><p>체력이 바닥일 때, 남길 주사위를 킵하고 다시 굴립니다.</p><span class="when">중반 위기</span></article>
+      <article class="card step"><span class="num">3</span><h3>박제한다</h3><p>비차원 끝, 최종 보스 악마주사위에 마지막 족보를 던집니다.</p><span class="when">여섯 번째 바이옴</span></article>
+    </div>
+    <p class="note">※ 한 판은 바이옴 6개로 이루어집니다. 3번 장면(비차원·악마주사위)은 개발 중인 정식판 기준의 의도한 흐름입니다.</p>
+
+    <figure class="shot">
+      <img class="pixel" src="assets/gameplay_forest.jpg" alt="트리키 요트 실제 전투 화면 — 숲 바이옴, 버섯 몬스터와 주사위 다섯 개" loading="lazy">
+      <figcaption>실제 전투 화면 — 숲 바이옴</figcaption>
+    </figure>
+
+    <figure class="shot">
+      <video controls preload="none" poster="assets/cover_no_logo.jpg">
+        <source src="https://d2x8kymwjom7h7.cloudfront.net/live/application_no/SGS0104044/images/12%ED%8C%80_%ED%8A%B8%EB%A6%AC%ED%82%A4%EC%9A%94%ED%8A%B8_30%EC%B4%88%ED%8B%B0%EC%A0%80_ts_1779945521664.mp4" type="video/mp4">
+      </video>
+      <figcaption>30초 티저 트레일러</figcaption>
+    </figure>
+
+    <details>
+      <summary>🌍 바이옴 둘러보기</summary>
+      <div class="body">
+        <div class="biomes">
+          <figure><img src="assets/biomes/forest.jpg" alt="숲 바이옴" loading="lazy"><figcaption>숲</figcaption></figure>
+          <figure><img src="assets/biomes/meadow.jpg" alt="초원 바이옴" loading="lazy"><figcaption>초원</figcaption></figure>
+          <figure><img src="assets/biomes/skyisland.jpg" alt="하늘섬 바이옴" loading="lazy"><figcaption>하늘섬</figcaption></figure>
+          <figure><img src="assets/biomes/volcano.jpg" alt="화산 바이옴" loading="lazy"><figcaption>화산</figcaption></figure>
+          <figure><img src="assets/biomes/abyss.jpg" alt="심연 바이옴" loading="lazy"><figcaption>심연</figcaption></figure>
+          <figure><img src="assets/biomes/void.jpg" alt="비차원 — 최종 바이옴" loading="lazy"><figcaption>비차원 — 최종 바이옴</figcaption></figure>
+        </div>
+      </div>
+    </details>
+    <p class="note">※ 첫 화면 배경은 AI로 만든 콘셉트 이미지입니다(로고·캐릭터는 팀 원본 아트). 위의 전투 화면·티저·바이옴 이미지는 실제 게임 화면과 리소스입니다.</p>
+  </div>
+</section>
+
+<!-- 5 로드맵: 언제 나오지, 누가 만들지 -->
+<section class="felt" id="roadmap">
+  <div class="wrap">
+    <h2><span class="ico">🗓️</span>로드맵</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>단계</th><th>결과물</th><th>확인 기준</th><th>지금 상태</th></tr></thead>
+        <tbody>
+          <tr><td>지금</td><td>STOVE 무료 데모, 몬스터·UI 아트 리메이크(숲·초원 완료)</td><td>처음 하는 사람이 데모 한 판을 끝까지 플레이</td><td><span class="now">무료 데모 공개 중</span> · 개발 중</td></tr>
+          <tr><td>다음</td><td>바이옴 6개 + 최종 보스 악마주사위까지 들어간 빌드, 4개 언어</td><td>비차원의 악마주사위까지 한 판이 끝까지 돌아감</td><td>2026년 12월 말 개발 마무리 목표</td></tr>
+          <tr><td>출시</td><td>STOVE 정식 출시(US$2.99)</td><td>정하지 않음</td><td>가격 US$2.99 · 출시일 미정</td></tr>
+          <tr><td>이후</td><td>업데이트, Steam 공개</td><td>정하지 않음</td><td>미정</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <blockquote>“대학교 4인 팀이 만듭니다. 마지막 리롤 한 번에 판이 뒤집히는 순간이 재미있는지, 데모로 확인하고 싶습니다.”<cite>— Studio 10&amp;6</cite></blockquote>
+    <details>
+      <summary>왜 이 게임을 만들었나요?</summary>
+      <div class="body"><p>누구나 한 번쯤 해 본 주사위 게임 ‘야추’에는 운에 웃고 우는 짜릿함이 있지만, 판이 길어지면 성장하는 재미가 부족했습니다. 그래서 대학교 4인 팀 Studio 10&amp;6은 발라트로의 조커 시너지와 슬레이 더 스파이어의 런 구조를 야추에 얹어, ‘주사위 다섯 개로 나만의 빌드를 키우는 게임’을 만들기로 했습니다. 운은 악마가 쥐어도, 그 운을 다루는 선택은 플레이어의 몫이었으면 했습니다.</p></div>
+    </details>
+  </div>
+</section>
+
+<!-- 6 자주 묻는 질문 -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2><span class="ico">💡</span>자주 묻는 질문</h2>
+    <details><summary>어떤 게임인가요?</summary><div class="body">야추 주사위 족보와 덱빌딩 로그라이크를 합친 턴제 전략 게임입니다. 매 턴 몬스터의 공격을 버티며 족보로 반격합니다.</div></details>
+    <details><summary>한 판은 얼마나 걸리나요?</summary><div class="body">한 판은 바이옴 6개로 이루어지고, 마지막은 비차원과 최종 보스 악마주사위입니다. 정확한 플레이 시간은 미정입니다.</div></details>
+    <details><summary>어떤 기기에서 할 수 있나요?</summary><div class="body">PC(STOVE)에서 마우스만으로 플레이합니다. 한국어·영어·일본어·중국어(간체)를 지원하며, 다른 플랫폼은 미정입니다.</div></details>
+    <details><summary>언제 해 볼 수 있나요?</summary><div class="body">지금 STOVE에서 무료 데모를 플레이할 수 있습니다. 정식 출시일은 미정입니다.</div></details>
+    <details><summary>가격은 얼마인가요?</summary><div class="body">데모는 무료입니다. 정식판은 US$2.99에 출시할 예정이며, 출시일은 미정입니다.</div></details>
+  </div>
+</section>
+
+<!-- 7 버튼: 그래서 뭘 하면 되지 -->
+<section class="cta" id="play">
+  <div class="wrap">
+    <div class="cta-box">
+      <a class="btn" href="https://store.onstove.com/ko/games/104888" target="_blank" rel="noopener">▶ STOVE에서 무료 데모 받기</a>
+      <p>PC · 무료 · 마우스만으로 플레이. 플레이해 보고 가장 짜릿했던 족보를 STOVE에 남겨 주세요.</p>
+    </div>
+
+    <details class="more">
+      <summary>더 보기 — 함께 주사위를 굴릴 캐릭터</summary>
+      <div class="body">
+        <p>모든 덱은 여정 주사위 1개 + 캐릭터 주사위 11개 = 12개로 시작합니다.</p>
+        <div class="chars">
+          <figure><img class="pixel" src="assets/characters/pawn_varhan.png" alt="PAWN VARHAN" loading="lazy"><figcaption><b>PAWN VARHAN</b>#안정 #방어</figcaption></figure>
+          <figure><img class="pixel" src="assets/characters/burnthead.png" alt="BURNTHEAD" loading="lazy"><figcaption><b>BURNTHEAD</b>#화상누적</figcaption></figure>
+          <figure><img class="pixel" src="assets/characters/christina.png" alt="CHRISTINA" loading="lazy"><figcaption><b>CHRISTINA</b>#골드 #상점</figcaption></figure>
+          <figure><img class="pixel" src="assets/characters/clovis.png" alt="CLOVIS" loading="lazy"><figcaption><b>CLOVIS</b>#회복 #성장</figcaption></figure>
+          <figure><img class="pixel" src="assets/characters/cobico.png" alt="COBICO CRIMSON" loading="lazy"><figcaption><b>COBICO CRIMSON</b>#폭발 #연쇄</figcaption></figure>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Studio 10&amp;6. All Rights Reserved.</span>
+    <span><a href="https://store.onstove.com/ko/games/104888" target="_blank" rel="noopener">STOVE</a> · <a href="https://github.com/JungYS24/playtrickyyacht" target="_blank" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
