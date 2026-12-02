@@ -196,3 +196,7 @@ footer a{color:var(--cream);margin:0 8px}
 .char picture img{height:150px;width:auto;margin:0 auto 12px;object-fit:contain}
 
 .dice-card picture{width:82%;display:block}
+
+.pill .lang{font-size:.75rem;color:var(--muted);display:flex;gap:4px;align-items:center;margin-left:4px}
+.pill .lang b{color:var(--cream)}
+.pill .lang a{color:var(--mint);border:0;padding:0}

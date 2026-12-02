@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jungys24.github.io/playtrickyyacht/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://jungys24.github.io/playtrickyyacht/howtoplay.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://jungys24.github.io/playtrickyyacht/characters.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://jungys24.github.io/playtrickyyacht/presskit.html</loc><lastmod>2026-12-01</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://jungys24.github.io/playtrickyyacht/</loc><lastmod>2026-12-02</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://jungys24.github.io/playtrickyyacht/"/><xhtml:link rel="alternate" hreflang="en" href="https://jungys24.github.io/playtrickyyacht/en/"/></url>
+  <url><loc>https://jungys24.github.io/playtrickyyacht/en/</loc><lastmod>2026-12-02</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://jungys24.github.io/playtrickyyacht/"/><xhtml:link rel="alternate" hreflang="en" href="https://jungys24.github.io/playtrickyyacht/en/"/></url>
+  <url><loc>https://jungys24.github.io/playtrickyyacht/howtoplay.html</loc><lastmod>2026-12-02</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://jungys24.github.io/playtrickyyacht/howtoplay.html"/><xhtml:link rel="alternate" hreflang="en" href="https://jungys24.github.io/playtrickyyacht/en/howtoplay.html"/></url>
+  <url><loc>https://jungys24.github.io/playtrickyyacht/en/howtoplay.html</loc><lastmod>2026-12-02</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://jungys24.github.io/playtrickyyacht/howtoplay.html"/><xhtml:link rel="alternate" hreflang="en" href="https://jungys24.github.io/playtrickyyacht/en/howtoplay.html"/></url>
+  <url><loc>https://jungys24.github.io/playtrickyyacht/characters.html</loc><lastmod>2026-12-02</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://jungys24.github.io/playtrickyyacht/characters.html"/><xhtml:link rel="alternate" hreflang="en" href="https://jungys24.github.io/playtrickyyacht/en/characters.html"/></url>
+  <url><loc>https://jungys24.github.io/playtrickyyacht/en/characters.html</loc><lastmod>2026-12-02</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://jungys24.github.io/playtrickyyacht/characters.html"/><xhtml:link rel="alternate" hreflang="en" href="https://jungys24.github.io/playtrickyyacht/en/characters.html"/></url>
+  <url><loc>https://jungys24.github.io/playtrickyyacht/presskit.html</loc><lastmod>2026-12-02</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://jungys24.github.io/playtrickyyacht/presskit.html"/><xhtml:link rel="alternate" hreflang="en" href="https://jungys24.github.io/playtrickyyacht/en/presskit.html"/></url>
+  <url><loc>https://jungys24.github.io/playtrickyyacht/en/presskit.html</loc><lastmod>2026-12-02</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://jungys24.github.io/playtrickyyacht/presskit.html"/><xhtml:link rel="alternate" hreflang="en" href="https://jungys24.github.io/playtrickyyacht/en/presskit.html"/></url>
 </urlset>
