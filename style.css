@@ -182,3 +182,15 @@ footer a{color:var(--cream);margin:0 8px}
 .ui-list .n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--gold);color:#1b1206;font-weight:700;font-size:.75rem}
 .ui-list b{color:var(--gold)}
 @media (max-width:760px){.ui-list{grid-template-columns:1fr}}
+
+/* ---------- animated mascots ---------- */
+.mascot{position:absolute;bottom:40px;width:230px;pointer-events:none;filter:drop-shadow(0 10px 8px rgba(0,0,0,.6))}
+.mascot img{width:100%}
+.mascot-left{left:max(2vw,calc(50% - 640px))}
+.mascot-right{right:max(2vw,calc(50% - 640px));width:210px}
+@media (max-width:1100px){.mascot{display:none}}
+.cta-box.has-mascot{position:relative}
+.mascot-cta{position:absolute;left:-40px;bottom:-14px;width:210px;pointer-events:none;filter:drop-shadow(0 8px 6px rgba(0,0,0,.6))}
+.mascot-cta img{width:100%}
+@media (max-width:820px){.mascot-cta{position:static;display:block;width:130px;margin:-10px auto 10px}}
+.char picture img{height:150px;width:auto;margin:0 auto 12px;object-fit:contain}
