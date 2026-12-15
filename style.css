@@ -203,7 +203,8 @@ footer a{color:var(--cream);margin:0 8px}
 
 /* 피드백 반영: 홈 영상, 더보기 버튼 */
 .pitch-video{margin:0;border:3px solid var(--gold);border-radius:10px;overflow:hidden;background:#000;box-shadow:0 0 0 4px #000,0 14px 40px rgba(0,0,0,.6);transform:rotate(-1.2deg)}
-.pitch-video video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.pitch-video video,.pitch-video iframe{display:block;width:100%;aspect-ratio:16/9;background:#000;border:0}
+.pitch-video figcaption a{color:var(--mint)}
 .pitch-video figcaption{font-size:.8rem;color:var(--muted);padding:6px 12px;background:rgba(5,11,7,.95);font-weight:400}
 .more-link{text-align:center;margin:26px 0 0}
 .shot-note{font-size:.8rem;color:var(--muted);text-align:center;margin:10px 0 0;font-weight:400}
