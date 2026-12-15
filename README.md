@@ -10,7 +10,7 @@ Studio 10&6의 주사위 로그라이트 **트리키 요트(Tricky Yacht)** 소�
 - `howtoplay.html` — 조작 방법(4단계 조작, 화면 구성 14곳, 주사위 효과)
 - `characters.html` — 플레이어블 캐릭터 5명
 - `presskit.html` — 프레스 킷(게임 정보, 로고·아이콘·키아트·스크린샷 다운로드, 전체 ZIP)
-- `en/` — 영어판 4페이지 (상단 KO | EN 전환)
+- `en/` `ja/` `zh/` — 영어·일본어·중국어(간체)판 각 4페이지 (상단 KO | EN | 日本語 | 中文 전환)
 - `style.css` — 공통 스타일 (펠트 그린 #1F3B24 · 촛불 골드 #F2C25B · 크림 #FCE9CF)
 
 ## 에셋
@@ -22,7 +22,7 @@ Studio 10&6의 주사위 로그라이트 **트리키 요트(Tricky Yacht)** 소�
 Settings → Pages → Source: Deploy from a branch → `main` / `(root)` → Save
 
 ## 검색 등록
-- `sitemap.xml`(한·영 8개 주소), `robots.txt` 포함
+- `sitemap.xml`(4개 언어 16개 주소), `robots.txt` 포함
 - 공유 이미지: `assets/og_image.jpg`(한국어), `assets/og_image_en.jpg`(영어) — 1200×630
 - Google Search Console·네이버 서치어드바이저 소유확인 태그는 `index.html` `<head>`의 주석을 풀고 코드를 넣으면 됩니다.
 

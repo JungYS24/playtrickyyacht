@@ -65,7 +65,7 @@ a{color:var(--gold)}
 .badge:hover{transform:translateY(-2px)}
 
 /* ---------- card + pitch ---------- */
-.pitch{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center;width:min(980px,92vw);margin:70px auto 40px;position:relative}
+.pitch{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;width:min(980px,92vw);margin:70px auto 40px;position:relative}
 .dice-card{justify-self:center;position:relative;width:min(240px,60vw);aspect-ratio:5/7;background:var(--cream);border-radius:10px;
   border:5px solid #fff;box-shadow:10px 12px 0 rgba(0,0,0,.55);transform:rotate(-8deg);display:grid;place-items:center;
   animation:card-tilt 6s ease-in-out infinite}
@@ -83,7 +83,7 @@ a{color:var(--gold)}
 /* ---------- generic sections ---------- */
 .wrap{width:min(1000px,92vw);margin:0 auto}
 section{padding:70px 0}
-h2{font-size:clamp(1.3rem,3vw,1.8rem);color:var(--cream);margin:0 0 28px;text-align:center;text-shadow:3px 3px 0 #000}
+h2{font-size:clamp(1.35rem,3vw,1.85rem);color:var(--cream);margin:0 0 28px;text-align:center;letter-spacing:.05em;line-height:1.5;text-shadow:2px 2px 0 #000}
 h3{color:var(--cream);margin:0;line-height:1.4}
 .panel{background:rgba(5,11,7,.72);border:1px solid var(--line);border-radius:14px;padding:28px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -200,3 +200,15 @@ footer a{color:var(--cream);margin:0 8px}
 .pill .lang{font-size:.75rem;color:var(--muted);display:flex;gap:4px;align-items:center;margin-left:4px}
 .pill .lang b{color:var(--cream)}
 .pill .lang a{color:var(--mint);border:0;padding:0}
+
+/* 피드백 반영: 홈 영상, 더보기 버튼 */
+.pitch-video{margin:0;border:3px solid var(--gold);border-radius:10px;overflow:hidden;background:#000;box-shadow:0 0 0 4px #000,0 14px 40px rgba(0,0,0,.6);transform:rotate(-1.2deg)}
+.pitch-video video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.pitch-video figcaption{font-size:.8rem;color:var(--muted);padding:6px 12px;background:rgba(5,11,7,.95);font-weight:400}
+.more-link{text-align:center;margin:26px 0 0}
+.shot-note{font-size:.8rem;color:var(--muted);text-align:center;margin:10px 0 0;font-weight:400}
+/* 일본어·중국어: 굵은 픽셀 서체에 없는 글자는 일반 굵기 픽셀 서체로 */
+@font-face{font-family:"Galmuri11CJK";src:url("fonts/Galmuri11.woff2") format("woff2");font-weight:100 900;font-display:swap}
+html[lang="ja"]{--pixel:"Galmuri11","Galmuri11CJK",system-ui,sans-serif}
+html[lang="zh-Hans"]{--pixel:"Galmuri11","Galmuri11CJK","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+html[lang="ko"] body{word-break:keep-all;overflow-wrap:break-word}
