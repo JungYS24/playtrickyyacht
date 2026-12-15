@@ -45,7 +45,9 @@ a{color:var(--gold)}
 /* ---------- hero ---------- */
 .hero{text-align:center;padding:40px 16px 20px;position:relative}
 .logo-wrap{position:relative;width:min(560px,86vw);margin:20px auto 0}
-.logo-wrap .logo{width:100%;filter:drop-shadow(0 0 22px rgba(242,194,91,.45)) drop-shadow(0 8px 0 rgba(0,0,0,.5))}
+.logo-wrap .logo{position:relative;z-index:1;width:100%;filter:drop-shadow(0 8px 0 rgba(0,0,0,.45))}
+.logo-wrap h1,.logo-wrap>a{position:relative;z-index:1;display:block}
+.logo-wrap .logo-glow{position:absolute;left:50%;top:50%;width:134%;max-width:none;transform:translate(-50%,-50%);pointer-events:none;z-index:0;opacity:.9}
 .logo-wrap .float-dice{position:absolute;right:-12%;top:-14%;width:30%;animation:bob 3.4s ease-in-out infinite;filter:drop-shadow(0 8px 10px rgba(0,0,0,.6))}
 .logo-wrap .page-title{position:absolute;right:-4%;bottom:-6%;font-size:clamp(2.2rem,7vw,4.2rem);color:var(--gold);font-weight:700;
   text-shadow:4px 4px 0 #000, -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000;line-height:1}
@@ -216,3 +218,5 @@ html[lang="ko"] body{word-break:keep-all;overflow-wrap:break-word}
 /* 검토 후 수정: 모바일 가로 넘침·장식 겹침 */
 html{overflow-x:clip}
 @media (max-width:760px){.pitch-video{transform:none}.pitch .confetti{display:none}}
+.logo-wrap .page-title{z-index:2;bottom:-15%;text-shadow:3px 3px 0 #000,0 0 18px rgba(0,0,0,.8)}
+.logo-wrap:has(.page-title){margin-bottom:40px}
