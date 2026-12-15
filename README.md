@@ -27,4 +27,4 @@ Settings → Pages → Source: Deploy from a branch → `main` / `(root)` → Sa
 - Google Search Console·네이버 서치어드바이저 소유확인 태그는 `index.html` `<head>`의 주석을 풀고 코드를 넣으면 됩니다.
 
 ## 티저 영상
-`assets/video/teaser.mp4`를 넣으면 로컬 파일을 먼저 재생합니다(없으면 STOVE 영상). YouTube를 쓰려면 `index.html`의 `<video>`를 iframe으로 바꾸세요.
+홈 소개 옆 영상은 STOVE 티저를 재생합니다. 자체 영상이나 YouTube로 바꾸려면 `index.html`의 `.pitch-video` 안을 수정하세요.

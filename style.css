@@ -212,3 +212,6 @@ footer a{color:var(--cream);margin:0 8px}
 html[lang="ja"]{--pixel:"Galmuri11","Galmuri11CJK",system-ui,sans-serif}
 html[lang="zh-Hans"]{--pixel:"Galmuri11","Galmuri11CJK","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
 html[lang="ko"] body{word-break:keep-all;overflow-wrap:break-word}
+/* 검토 후 수정: 모바일 가로 넘침·장식 겹침 */
+html{overflow-x:clip}
+@media (max-width:760px){.pitch-video{transform:none}.pitch .confetti{display:none}}
