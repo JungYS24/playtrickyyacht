@@ -220,3 +220,8 @@ html{overflow-x:clip}
 @media (max-width:760px){.pitch-video{transform:none}.pitch .confetti{display:none}}
 .logo-wrap .page-title{z-index:2;bottom:-15%;text-shadow:3px 3px 0 #000,0 0 18px rgba(0,0,0,.8)}
 .logo-wrap:has(.page-title){margin-bottom:40px}
+
+/* 개인정보 처리방침 */
+footer .privacy{max-width:720px;margin:14px auto 0;font-size:.68rem;line-height:1.6;color:var(--muted);opacity:.85}
+footer .privacy b{color:var(--cream);font-weight:700}
+footer .privacy a{margin:0 2px;text-decoration:underline}
